@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>俄羅斯方塊 Tetris - 啟動頁面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            background-color: #f4f4f4;
+        }
+        #launch-button {
+            padding: 15px 30px;
+            font-size: 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none; /* 移除連結下劃線 */
+            display: inline-block;
+            transition: background-color 0.3s ease;
+        }
+        #launch-button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>網頁版俄羅斯方塊</h1>
+    <p>點擊下方按鈕開始遊戲。您的遊戲數據將會安全地記錄在 Google Sheet 中。</p>
+    
+    <a id="launch-button" 
+       href="https://script.google.com/macros/s/AKfycbwiOy83Hs4BpGQthDmAIjvckBMhD0cjTFeXwxrCjFxAGMvWjmSr7MYSdIeiLTGsr1ylUg/exec" 
+       target="_top">
+        啟動遊戲 (進入名稱輸入頁)
+    </a>
+
+    <p style="margin-top: 20px; font-size: 14px; color: #666;">
+        *本遊戲服務由 Google Apps Script 提供支援*
+    </p>
+
+</body>
+</html>
